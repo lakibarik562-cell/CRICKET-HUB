@@ -238,7 +238,8 @@ body.is-admin #commCard{order:5}
   </div>
   <div id="histCard" class="card">
     <h2>🏆 Completed Matches Archive <small style="color:var(--mut);font-weight:400" id="histCount"></small></h2>
-    <input id="hSearch" placeholder="🔍 Search tournament, team, player or match # (even 1 letter)..." oninput="drawHist()">
+      <button class="btn bp sm" id="impBtn" style="margin-bottom:8px" onclick="importJSON()">📥 Import JSON Match</button>
+   <input id="hSearch" placeholder="🔍 Search tournament, team, player or match # (even 1 letter)..." oninput="drawHist()">
     <div class="chips" id="hChips"></div>
     <div class="tw"><table id="histT"></table></div>
   </div>
